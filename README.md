@@ -8,10 +8,16 @@ Análise exploratória e pré-processamento de dados de número de vendas de vid
 
 # Arquivos importantes do repositório
 | Nome do Arquivo | Descrição |
+| --- | --- |
 | MVP_VideoGame_Vendas.ipynb | Notebook com código, resultados, interpretações, decisões e conclusões |
 | vgsales.csv | Dataset contendo os dados utilizado nas análises |
 
-# Arquivos importantes do repositório
+# Como executar
+1. Abra o notebook no Google Colab: https://colab.research.google.com/drive/1vTTYUY6Rq83zScJf8JY03PvN3-wWv42z?usp=sharing
+2. Execute Ambiente de execução → Executar tudo.
+Os dados são lidos diretamente deste repositório pela URL raw do GitHub, sem necessidade de upload ou credenciais.
+
+Dependências: 
 
 # Fonte do dataset
 Video Game Sales - Analyze sales data from more than 16,500 games (Version 2):
